@@ -7,7 +7,7 @@ const field=(id,label,html,cls='')=>`<label class="field ${cls}"><span>${label}<
 const select=(id,items)=>`<select id="${id}">${opts(items)}</select>`;
 const num=(id,placeholder='0',min=0)=>`<input id="${id}" type="number" min="${min}" step="any" placeholder="${placeholder}">`;
 const common=()=>field('deadline','Срок',select('deadline',[['long','7–10 рабочих дней'],['standard','3–5 рабочих дней'],['fast','До 3 рабочих дней']]))+field('font','Шрифт',select('font',[['14','14'],['12','12']]))+field('spacing','Межстрочный интервал',select('spacing',[['1.5','1.5'],['1','1.0'],['1.15','1.15']]));
-const articleFormat=()=>field('font','Шрифт',select('font',[['14','14'],['12','12']]))+field('spacing','Межстрочный интервал',select('spacing',[['1.5','1.5'],['1','1.0'],['1.15','1.15']]));
+const articleFormat=()=>common();
 const ap=()=>field('system','Система проверки',select('system',[['free','Бесплатный Антиплагиат.ру'],['paid','Платная система']]));
 const pages=()=>field('pages','Количество страниц',num('pages','Например, 50',1));
 const diplomaGroups={
